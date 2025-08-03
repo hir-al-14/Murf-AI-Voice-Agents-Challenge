@@ -1,0 +1,91 @@
+/* Base Setup */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(120deg, #3b2bd6, #8750f7);
+    color: #fff;
+}
+
+/* Card Box */
+.card {
+    position: relative;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 3rem;
+    border-radius: 20px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    color: #131d57;
+}
+
+.subtitle {
+    color: #131d57;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.desc {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #f0f0ff;
+}
+
+/* Mic Icon */
+.mic-icon {
+    width: 70px;
+    animation: pulse 2s infinite;
+    filter: drop-shadow(0 0 5px #ffffffaa);
+}
+
+/* Pulse Effect */
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.85; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Background Circles */
+.bg-animated {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.circle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, #ffffff22, transparent);
+    border-radius: 50%;
+    top: 20%;
+    left: 10%;
+    animation: float 10s infinite linear alternate;
+}
+
+.circle.delay {
+    width: 300px;
+    height: 300px;
+    top: 60%;
+    left: 70%;
+    animation-delay: 5s;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) scale(1); }
+    100% { transform: translateY(-40px) scale(1.05); }
+}
